@@ -45,15 +45,6 @@ export default function Services() {
     });
   }, [monthlySIP, returnRate, timeHorizon, monthlyExpense, inflationRate, emiAmount]);
 
-  const serviceLedger = [
-    { id: "sip", title: "SIP Investment Planning", description: "Systematic Investment Plans designed to build wealth gradually through disciplined, regular investments." },
-    { id: "portfolio", title: "Portfolio Management", description: "Professional management and rebalancing of your investment portfolio aligned with market conditions." },
-    { id: "retirement", title: "Retirement Planning", description: "Strategic planning to ensure a comfortable retirement with adequate corpus and steady income streams." },
-    { id: "education", title: "Child Education Planning", description: "Secure your child's educational future with targeted investment plans for schools and higher education." },
-    { id: "wealth", title: "Wealth Creation", description: "Build substantial wealth through diversified portfolio strategies and optimized asset allocation." },
-    { id: "tax", title: "Tax Saving Investments", description: "Maximize tax efficiency with investments under Section 80C and other tax-saving instruments." }
-  ];
-
   return (
     <main className="min-h-screen bg-white py-16">
       <div className="max-w-7xl mx-auto px-6">
@@ -84,44 +75,44 @@ export default function Services() {
               {activeTab === 'sip' && (
                 <>
                   <div>
-                    <label className="text-[10px] font-bold text-slate-500 uppercase block mb-1">Monthly Investment: ₹{monthlySIP.toLocaleString('en-IN')}</label>
-                    <input type="range" min="5000" max="200000" step="1000" value={monthlySIP} onChange={(e) => setMonthlySIP(Number(e.target.value))} className="w-full h-1 bg-slate-200 accent-blue-600 cursor-pointer" />
+                    <label htmlFor="sip-monthly" className="text-[10px] font-bold text-slate-500 uppercase block mb-1">Monthly Investment: ₹{monthlySIP.toLocaleString('en-IN')}</label>
+                    <input id="sip-monthly" type="range" min="5000" max="200000" step="1000" value={monthlySIP} onChange={(e) => setMonthlySIP(Number(e.target.value))} className="w-full h-1 bg-slate-200 accent-blue-600 cursor-pointer" />
                   </div>
                   <div>
-                    <label className="text-[10px] font-bold text-slate-500 uppercase block mb-1">Return Rate: {returnRate}%</label>
-                    <input type="range" min="8" max="18" step="0.5" value={returnRate} onChange={(e) => setReturnRate(Number(e.target.value))} className="w-full h-1 bg-slate-200 accent-blue-600 cursor-pointer" />
+                    <label htmlFor="sip-return" className="text-[10px] font-bold text-slate-500 uppercase block mb-1">Return Rate: {returnRate}%</label>
+                    <input id="sip-return" type="range" min="8" max="18" step="0.5" value={returnRate} onChange={(e) => setReturnRate(Number(e.target.value))} className="w-full h-1 bg-slate-200 accent-blue-600 cursor-pointer" />
                   </div>
                   <div>
-                    <label className="text-[10px] font-bold text-slate-500 uppercase block mb-1">Horizon: {timeHorizon} Years</label>
-                    <input type="range" min="5" max="35" step="1" value={timeHorizon} onChange={(e) => setTimeHorizon(Number(e.target.value))} className="w-full h-1 bg-slate-200 accent-blue-600 cursor-pointer" />
+                    <label htmlFor="sip-horizon" className="text-[10px] font-bold text-slate-500 uppercase block mb-1">Horizon: {timeHorizon} Years</label>
+                    <input id="sip-horizon" type="range" min="5" max="35" step="1" value={timeHorizon} onChange={(e) => setTimeHorizon(Number(e.target.value))} className="w-full h-1 bg-slate-200 accent-blue-600 cursor-pointer" />
                   </div>
                 </>
               )}
               {activeTab === 'inflation' && (
                 <>
                   <div>
-                    <label className="text-[10px] font-bold text-slate-500 uppercase block mb-1">Current Monthly Expense: ₹{monthlyExpense.toLocaleString('en-IN')}</label>
-                    <input type="range" min="10000" max="500000" step="5000" value={monthlyExpense} onChange={(e) => setMonthlyExpense(Number(e.target.value))} className="w-full h-1 bg-slate-200 accent-blue-600 cursor-pointer" />
+                    <label htmlFor="inflation-expense" className="text-[10px] font-bold text-slate-500 uppercase block mb-1">Current Monthly Expense: ₹{monthlyExpense.toLocaleString('en-IN')}</label>
+                    <input id="inflation-expense" type="range" min="10000" max="500000" step="5000" value={monthlyExpense} onChange={(e) => setMonthlyExpense(Number(e.target.value))} className="w-full h-1 bg-slate-200 accent-blue-600 cursor-pointer" />
                   </div>
                   <div>
-                    <label className="text-[10px] font-bold text-slate-500 uppercase block mb-1">Inflation Rate: {inflationRate}%</label>
-                    <input type="range" min="4" max="10" step="0.5" value={inflationRate} onChange={(e) => setInflationRate(Number(e.target.value))} className="w-full h-1 bg-slate-200 accent-blue-600 cursor-pointer" />
+                    <label htmlFor="inflation-rate" className="text-[10px] font-bold text-slate-500 uppercase block mb-1">Inflation Rate: {inflationRate}%</label>
+                    <input id="inflation-rate" type="range" min="4" max="10" step="0.5" value={inflationRate} onChange={(e) => setInflationRate(Number(e.target.value))} className="w-full h-1 bg-slate-200 accent-blue-600 cursor-pointer" />
                   </div>
                   <div>
-                     <label className="text-[10px] font-bold text-slate-500 uppercase block mb-1">Time Horizon: {timeHorizon} Years</label>
-                     <input type="range" min="5" max="35" step="1" value={timeHorizon} onChange={(e) => setTimeHorizon(Number(e.target.value))} className="w-full h-1 bg-slate-200 accent-blue-600 cursor-pointer" />
+                     <label htmlFor="inflation-horizon" className="text-[10px] font-bold text-slate-500 uppercase block mb-1">Time Horizon: {timeHorizon} Years</label>
+                     <input id="inflation-horizon" type="range" min="5" max="35" step="1" value={timeHorizon} onChange={(e) => setTimeHorizon(Number(e.target.value))} className="w-full h-1 bg-slate-200 accent-blue-600 cursor-pointer" />
                   </div>
                 </>
               )}
               {activeTab === 'debt' && (
                 <>
                   <div>
-                    <label className="text-[10px] font-bold text-slate-500 uppercase block mb-1">Monthly EMI Drag: ₹{emiAmount.toLocaleString('en-IN')}</label>
-                    <input type="range" min="5000" max="200000" step="1000" value={emiAmount} onChange={(e) => setEmiAmount(Number(e.target.value))} className="w-full h-1 bg-slate-200 accent-blue-600 cursor-pointer" />
+                    <label htmlFor="debt-emi" className="text-[10px] font-bold text-slate-500 uppercase block mb-1">Monthly EMI Drag: ₹{emiAmount.toLocaleString('en-IN')}</label>
+                    <input id="debt-emi" type="range" min="5000" max="200000" step="1000" value={emiAmount} onChange={(e) => setEmiAmount(Number(e.target.value))} className="w-full h-1 bg-slate-200 accent-blue-600 cursor-pointer" />
                   </div>
                   <div>
-                    <label className="text-[10px] font-bold text-slate-500 uppercase block mb-1">Duration: {timeHorizon} Years</label>
-                    <input type="range" min="5" max="35" step="1" value={timeHorizon} onChange={(e) => setTimeHorizon(Number(e.target.value))} className="w-full h-1 bg-slate-200 accent-blue-600 cursor-pointer" />
+                    <label htmlFor="debt-duration" className="text-[10px] font-bold text-slate-500 uppercase block mb-1">Duration: {timeHorizon} Years</label>
+                    <input id="debt-duration" type="range" min="5" max="35" step="1" value={timeHorizon} onChange={(e) => setTimeHorizon(Number(e.target.value))} className="w-full h-1 bg-slate-200 accent-blue-600 cursor-pointer" />
                   </div>
                 </>
               )}

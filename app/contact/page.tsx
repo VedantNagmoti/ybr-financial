@@ -136,8 +136,9 @@ export default function Contact() {
               <form onSubmit={executeCallbackRequest} className="space-y-4">
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   <div>
-                    <label className="block text-[11px] font-bold text-slate-600 uppercase tracking-wide mb-1.5">Your Full Name *</label>
+                    <label htmlFor="clientName" className="block text-[11px] font-bold text-slate-600 uppercase tracking-wide mb-1.5">Your Full Name *</label>
                     <input 
+                      id="clientName"
                       type="text" 
                       name="clientName" 
                       value={callbackData.clientName}
@@ -147,8 +148,9 @@ export default function Contact() {
                     />
                   </div>
                   <div>
-                    <label className="block text-[11px] font-bold text-slate-600 uppercase tracking-wide mb-1.5">Mobile Contact Vector *</label>
+                    <label htmlFor="contactNumber" className="block text-[11px] font-bold text-slate-600 uppercase tracking-wide mb-1.5">Mobile Contact Vector *</label>
                     <input 
+                      id="contactNumber"
                       type="tel" 
                       name="contactNumber" 
                       value={callbackData.contactNumber}
@@ -161,9 +163,11 @@ export default function Contact() {
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   <div>
-                    <label className="block text-[11px] font-bold text-slate-600 uppercase tracking-wide mb-1.5">Preferred Return Window</label>
+                    <label htmlFor="preferredTime" className="block text-[11px] font-bold text-slate-600 uppercase tracking-wide mb-1.5">Preferred Return Window</label>
                     <select 
+                      id="preferredTime"
                       name="preferredTime" 
+                      title="Preferred Return Window"
                       value={callbackData.preferredTime}
                       onChange={handleInputChange}
                       className="w-full text-xs border border-slate-200 rounded-md p-3 bg-slate-50 focus:outline-hidden focus:border-blue-500 focus:bg-white transition-all"
@@ -174,9 +178,11 @@ export default function Contact() {
                     </select>
                   </div>
                   <div>
-                    <label className="block text-[11px] font-bold text-slate-600 uppercase tracking-wide mb-1.5">Advisory Core Focus</label>
+                    <label htmlFor="portfolioContext" className="block text-[11px] font-bold text-slate-600 uppercase tracking-wide mb-1.5">Advisory Core Focus</label>
                     <select 
+                      id="portfolioContext"
                       name="portfolioContext" 
+                      title="Advisory Core Focus"
                       value={callbackData.portfolioContext}
                       onChange={handleInputChange}
                       className="w-full text-xs border border-slate-200 rounded-md p-3 bg-slate-50 focus:outline-hidden focus:border-blue-500 focus:bg-white transition-all"

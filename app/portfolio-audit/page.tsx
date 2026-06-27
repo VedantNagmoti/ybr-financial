@@ -218,51 +218,51 @@ export default function PortfolioAudit() {
               <h2 className="text-base font-bold text-slate-900 border-b border-slate-200 pb-2 uppercase tracking-wide">01. Identity, Compliance & Household Anchors</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
                 <div className="sm:col-span-2 md:col-span-1">
-                  <label className="block font-medium text-slate-700 mb-1">Full Legal Name *</label>
-                  <input type="text" name="fullName" value={formData.fullName} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="John Doe" />
+                  <label htmlFor="fullName" className="block font-medium text-slate-700 mb-1">Full Legal Name *</label>
+                  <input id="fullName" type="text" name="fullName" value={formData.fullName} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="John Doe" />
                 </div>
                 <div>
-                  <label className="block font-medium text-slate-700 mb-1">Mobile Core Coordinate *</label>
-                  <input type="tel" name="mobile" value={formData.mobile} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="10-digit number" />
+                  <label htmlFor="mobile" className="block font-medium text-slate-700 mb-1">Mobile Core Coordinate *</label>
+                  <input id="mobile" type="tel" name="mobile" value={formData.mobile} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="10-digit number" />
                 </div>
                 <div>
-                  <label className="block font-medium text-slate-700 mb-1">Secure Email Address</label>
-                  <input type="email" name="email" value={formData.email} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="client@domain.com" />
+                  <label htmlFor="email" className="block font-medium text-slate-700 mb-1">Secure Email Address</label>
+                  <input id="email" type="email" name="email" value={formData.email} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="client@domain.com" />
                 </div>
                 <div>
-                  <label className="block font-medium text-slate-700 mb-1">Current Age *</label>
-                  <input type="number" name="age" value={formData.age} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" />
+                  <label htmlFor="age" className="block font-medium text-slate-700 mb-1">Current Age *</label>
+                  <input id="age" type="number" name="age" value={formData.age} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" />
                 </div>
                 <div>
-                  <label className="block font-medium text-slate-700 mb-1">Intended Retirement Age</label>
-                  <input type="number" name="intendedRetirementAge" value={formData.intendedRetirementAge} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" />
+                  <label htmlFor="intendedRetirementAge" className="block font-medium text-slate-700 mb-1">Intended Retirement Age</label>
+                  <input id="intendedRetirementAge" type="number" name="intendedRetirementAge" value={formData.intendedRetirementAge} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" />
                 </div>
                 <div>
-                  <label className="block font-medium text-slate-700 mb-1">Residential Status Compliance</label>
-                  <select name="residentialStatus" value={formData.residentialStatus} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 bg-white outline-none text-slate-900">
+                  <label htmlFor="residentialStatus" className="block font-medium text-slate-700 mb-1">Residential Status Compliance</label>
+                  <select id="residentialStatus" title="Residential Status Compliance" name="residentialStatus" value={formData.residentialStatus} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 bg-white outline-none text-slate-900">
                     <option>Resident Indian</option>
                     <option>NRI (Non-Resident Indian)</option>
                     <option>PIO / OCI Cardholder</option>
                   </select>
                 </div>
                 <div>
-                  <label className="block font-medium text-slate-700 mb-1">City Node *</label>
-                  <input type="text" name="city" value={formData.city} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="Mumbai" />
+                  <label htmlFor="city" className="block font-medium text-slate-700 mb-1">City Node *</label>
+                  <input id="city" type="text" name="city" value={formData.city} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="Mumbai" />
                 </div>
                 <div>
-                  <label className="block font-medium text-slate-700 mb-1">Country Node</label>
-                  <input type="text" name="country" value={formData.country} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" />
+                  <label htmlFor="country" className="block font-medium text-slate-700 mb-1">Country Node</label>
+                  <input id="country" type="text" name="country" value={formData.country} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" />
                 </div>
                 <div>
-                  <label className="block font-medium text-slate-700 mb-1">Marital Status</label>
-                  <select name="maritalStatus" value={formData.maritalStatus} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 bg-white outline-none text-slate-900">
+                  <label htmlFor="maritalStatus" className="block font-medium text-slate-700 mb-1">Marital Status</label>
+                  <select id="maritalStatus" title="Marital Status" name="maritalStatus" value={formData.maritalStatus} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 bg-white outline-none text-slate-900">
                     <option>Single</option>
                     <option>Married</option>
                   </select>
                 </div>
                 <div>
-                  <label className="block font-medium text-slate-700 mb-1">Number of Children</label>
-                  <select name="childrenCount" value={formData.childrenCount} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 bg-white outline-none text-slate-900">
+                  <label htmlFor="childrenCount" className="block font-medium text-slate-700 mb-1">Number of Children</label>
+                  <select id="childrenCount" title="Number of Children" name="childrenCount" value={formData.childrenCount} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 bg-white outline-none text-slate-900">
                     <option>0</option>
                     <option>1</option>
                     <option>2</option>
@@ -270,8 +270,8 @@ export default function PortfolioAudit() {
                   </select>
                 </div>
                 <div>
-                  <label className="block font-medium text-slate-700 mb-1">Dependent Parents Size</label>
-                  <select name="dependentParents" value={formData.dependentParents} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 bg-white outline-none text-slate-900">
+                  <label htmlFor="dependentParents" className="block font-medium text-slate-700 mb-1">Dependent Parents Size</label>
+                  <select id="dependentParents" title="Dependent Parents Size" name="dependentParents" value={formData.dependentParents} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 bg-white outline-none text-slate-900">
                     <option>0</option>
                     <option>1</option>
                     <option>2</option>
@@ -291,8 +291,8 @@ export default function PortfolioAudit() {
                 <h3 className="font-bold text-blue-800 tracking-wider text-[10px] uppercase">A. Inflow Channels</h3>
                 <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
                   <div>
-                    <label className="block font-medium text-slate-700 mb-1">Primary Profession Archetype</label>
-                    <select name="professionType" value={formData.professionType} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 bg-white outline-none text-slate-900">
+                    <label htmlFor="professionType" className="block font-medium text-slate-700 mb-1">Primary Profession Archetype</label>
+                    <select id="professionType" title="Primary Profession Archetype" name="professionType" value={formData.professionType} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 bg-white outline-none text-slate-900">
                       <option>Salaried (Corporate)</option>
                       <option>Salaried (Government)</option>
                       <option>Business Owner / Entrepreneur</option>
@@ -301,48 +301,48 @@ export default function PortfolioAudit() {
                     </select>
                   </div>
                   <div>
-                    <label className="block font-medium text-slate-700 mb-1">Fixed Net Monthly In-Hand (₹) *</label>
-                    <input type="number" name="fixedMonthlyIncome" value={formData.fixedMonthlyIncome} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="0" />
+                    <label htmlFor="fixedMonthlyIncome" className="block font-medium text-slate-700 mb-1">Fixed Net Monthly In-Hand (₹) *</label>
+                    <input id="fixedMonthlyIncome" type="number" name="fixedMonthlyIncome" value={formData.fixedMonthlyIncome} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="0" />
                   </div>
                   <div>
-                    <label className="block font-medium text-slate-700 mb-1">Variable Annual Bonus/Incentives (₹)</label>
-                    <input type="number" name="variableAnnualInflow" value={formData.variableAnnualInflow} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="0" />
+                    <label htmlFor="variableAnnualInflow" className="block font-medium text-slate-700 mb-1">Variable Annual Bonus/Incentives (₹)</label>
+                    <input id="variableAnnualInflow" type="number" name="variableAnnualInflow" value={formData.variableAnnualInflow} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="0" />
                   </div>
                   <div>
-                    <label className="block font-medium text-slate-700 mb-1">Monthly Rental / Passive Inflow (₹)</label>
-                    <input type="number" name="rentalPassiveInflow" value={formData.rentalPassiveInflow} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="0" />
+                    <label htmlFor="rentalPassiveInflow" className="block font-medium text-slate-700 mb-1">Monthly Rental / Passive Inflow (₹)</label>
+                    <input id="rentalPassiveInflow" type="number" name="rentalPassiveInflow" value={formData.rentalPassiveInflow} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="0" />
                   </div>
                   <div>
-                    <label className="block font-medium text-slate-700 mb-1">Annual Business Dividends/Profit (₹)</label>
-                    <input type="number" name="businessNetProfit" value={formData.businessNetProfit} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="0" />
+                    <label htmlFor="businessNetProfit" className="block font-medium text-slate-700 mb-1">Annual Business Dividends/Profit (₹)</label>
+                    <input id="businessNetProfit" type="number" name="businessNetProfit" value={formData.businessNetProfit} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="0" />
                   </div>
                 </div>
 
                 <h3 className="font-bold text-amber-800 tracking-wider text-[10px] uppercase border-t border-slate-200 pt-4">B. Outflow Burdens & EMIs</h3>
                 <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
                   <div>
-                    <label className="block font-medium text-slate-700 mb-1">Monthly Living Overheads *</label>
-                    <input type="number" name="monthlyLivingOverheads" value={formData.monthlyLivingOverheads} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="Excluding debt" />
+                    <label htmlFor="monthlyLivingOverheads" className="block font-medium text-slate-700 mb-1">Monthly Living Overheads *</label>
+                    <input id="monthlyLivingOverheads" type="number" name="monthlyLivingOverheads" value={formData.monthlyLivingOverheads} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="Excluding debt" />
                   </div>
                   <div>
-                    <label className="block font-medium text-slate-700 mb-1">Home Loan Monthly EMI (₹)</label>
-                    <input type="number" name="homeLoanEmi" value={formData.homeLoanEmi} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="0" />
+                    <label htmlFor="homeLoanEmi" className="block font-medium text-slate-700 mb-1">Home Loan Monthly EMI (₹)</label>
+                    <input id="homeLoanEmi" type="number" name="homeLoanEmi" value={formData.homeLoanEmi} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="0" />
                   </div>
                   <div>
-                    <label className="block font-medium text-slate-700 mb-1">Vehicle/Car Monthly EMI (₹)</label>
-                    <input type="number" name="carLoanEmi" value={formData.carLoanEmi} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="0" />
+                    <label htmlFor="carLoanEmi" className="block font-medium text-slate-700 mb-1">Vehicle/Car Monthly EMI (₹)</label>
+                    <input id="carLoanEmi" type="number" name="carLoanEmi" value={formData.carLoanEmi} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="0" />
                   </div>
                   <div>
-                    <label className="block font-medium text-slate-700 mb-1">Personal/Education Monthly EMI (₹)</label>
-                    <input type="number" name="personalLoanEmi" value={formData.personalLoanEmi} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="0" />
+                    <label htmlFor="personalLoanEmi" className="block font-medium text-slate-700 mb-1">Personal/Education Monthly EMI (₹)</label>
+                    <input id="personalLoanEmi" type="number" name="personalLoanEmi" value={formData.personalLoanEmi} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="0" />
                   </div>
                   <div>
-                    <label className="block font-medium text-slate-700 mb-1">Outstanding Loans Balance (₹)</label>
-                    <input type="number" name="totalOutstandingLoans" value={formData.totalOutstandingLoans} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="Total principal" />
+                    <label htmlFor="totalOutstandingLoans" className="block font-medium text-slate-700 mb-1">Outstanding Loans Balance (₹)</label>
+                    <input id="totalOutstandingLoans" type="number" name="totalOutstandingLoans" value={formData.totalOutstandingLoans} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="Total principal" />
                   </div>
                   <div>
-                    <label className="block font-medium text-slate-700 mb-1">Weighted Interest Rate on Debt (%)</label>
-                    <input type="number" name="weightedInterestRate" value={formData.weightedInterestRate} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="e.g. 9.5" />
+                    <label htmlFor="weightedInterestRate" className="block font-medium text-slate-700 mb-1">Weighted Interest Rate on Debt (%)</label>
+                    <input id="weightedInterestRate" type="number" name="weightedInterestRate" value={formData.weightedInterestRate} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="e.g. 9.5" />
                   </div>
                 </div>
               </div>
@@ -357,32 +357,32 @@ export default function PortfolioAudit() {
               
               <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
-                  <label className="block font-medium text-slate-700 mb-1">Equity Mutual Funds & Stocks (₹)</label>
-                  <input type="number" name="assetEquityValue" value={formData.assetEquityValue} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="0" />
+                  <label htmlFor="assetEquityValue" className="block font-medium text-slate-700 mb-1">Equity Mutual Funds & Stocks (₹)</label>
+                  <input id="assetEquityValue" type="number" name="assetEquityValue" value={formData.assetEquityValue} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="0" />
                 </div>
                 <div>
-                  <label className="block font-medium text-slate-700 mb-1">Fixed Deposits & Debt Funds (₹)</label>
-                  <input type="number" name="assetDebtValue" value={formData.assetDebtValue} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="0" />
+                  <label htmlFor="assetDebtValue" className="block font-medium text-slate-700 mb-1">Fixed Deposits & Debt Funds (₹)</label>
+                  <input id="assetDebtValue" type="number" name="assetDebtValue" value={formData.assetDebtValue} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="0" />
                 </div>
                 <div>
-                  <label className="block font-medium text-slate-700 mb-1">Provident Funds (EPF, PPF, NPS) (₹)</label>
-                  <input type="number" name="assetProvidentValue" value={formData.assetProvidentValue} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="0" />
+                  <label htmlFor="assetProvidentValue" className="block font-medium text-slate-700 mb-1">Provident Funds (EPF, PPF, NPS) (₹)</label>
+                  <input id="assetProvidentValue" type="number" name="assetProvidentValue" value={formData.assetProvidentValue} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="0" />
                 </div>
                 <div>
-                  <label className="block font-medium text-slate-700 mb-1">Commercial / Secondary Real Estate (₹)</label>
-                  <input type="number" name="assetRealEstateValue" value={formData.assetRealEstateValue} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="Exclude primary home" />
+                  <label htmlFor="assetRealEstateValue" className="block font-medium text-slate-700 mb-1">Commercial / Secondary Real Estate (₹)</label>
+                  <input id="assetRealEstateValue" type="number" name="assetRealEstateValue" value={formData.assetRealEstateValue} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="Exclude primary home" />
                 </div>
                 <div>
-                  <label className="block font-medium text-slate-700 mb-1">Physical Gold & SGB Holdings (₹)</label>
-                  <input type="number" name="assetGoldValue" value={formData.assetGoldValue} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="0" />
+                  <label htmlFor="assetGoldValue" className="block font-medium text-slate-700 mb-1">Physical Gold & SGB Holdings (₹)</label>
+                  <input id="assetGoldValue" type="number" name="assetGoldValue" value={formData.assetGoldValue} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="0" />
                 </div>
                 <div>
-                  <label className="block font-medium text-slate-700 mb-1">Alternative Assets / Crypto (₹)</label>
-                  <input type="number" name="assetAlternativeValue" value={formData.assetAlternativeValue} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="0" />
+                  <label htmlFor="assetAlternativeValue" className="block font-medium text-slate-700 mb-1">Alternative Assets / Crypto (₹)</label>
+                  <input id="assetAlternativeValue" type="number" name="assetAlternativeValue" value={formData.assetAlternativeValue} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="0" />
                 </div>
                 <div className="sm:col-span-2 md:col-span-3 border-t border-slate-200 pt-4">
-                  <label className="block font-medium text-slate-700 mb-2">Primary Portfolio Management Vehicle Style</label>
-                  <select name="portfolioManagementStyle" value={formData.portfolioManagementStyle} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 bg-white outline-none text-slate-900">
+                  <label htmlFor="portfolioManagementStyle" className="block font-medium text-slate-700 mb-2">Primary Portfolio Management Vehicle Style</label>
+                  <select id="portfolioManagementStyle" title="Primary Portfolio Management Vehicle Style" name="portfolioManagementStyle" value={formData.portfolioManagementStyle} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 bg-white outline-none text-slate-900">
                     <option value="Self-Managed">Self-Managed (Direct stocks/mutual funds)</option>
                     <option value="Managed by Bank RM">Managed by Banking Relationship Manager</option>
                     <option value="regular mutual funds via broker">Traditional Regular Mutual Fund Plans via Local Agent/Broker</option>
@@ -402,28 +402,28 @@ export default function PortfolioAudit() {
                 <h3 className="font-bold text-emerald-800 tracking-wider text-[10px] uppercase">A. Protection Layer Assets</h3>
                 <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
                   <div>
-                    <label className="block font-medium text-slate-700 mb-1">Emergency Cash Reserve Buffer (₹)</label>
-                    <input type="number" name="emergencyCashReserve" value={formData.emergencyCashReserve} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="Savings/Liquid funds" />
+                    <label htmlFor="emergencyCashReserve" className="block font-medium text-slate-700 mb-1">Emergency Cash Reserve Buffer (₹)</label>
+                    <input id="emergencyCashReserve" type="number" name="emergencyCashReserve" value={formData.emergencyCashReserve} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="Savings/Liquid funds" />
                   </div>
                   <div>
-                    <label className="block font-medium text-slate-700 mb-1">Health Insurance Cover Value (₹)</label>
-                    <input type="number" name="healthInsuranceCoverage" value={formData.healthInsuranceCoverage} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="Exclude company policy" />
+                    <label htmlFor="healthInsuranceCoverage" className="block font-medium text-slate-700 mb-1">Health Insurance Cover Value (₹)</label>
+                    <input id="healthInsuranceCoverage" type="number" name="healthInsuranceCoverage" value={formData.healthInsuranceCoverage} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="Exclude company policy" />
                   </div>
                   <div>
-                    <label className="block font-medium text-slate-700 mb-1">Pure Term Life Insurance Benefit (₹)</label>
-                    <input type="number" name="termInsuranceSumAssured" value={formData.termInsuranceSumAssured} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="Total death assurance" />
+                    <label htmlFor="termInsuranceSumAssured" className="block font-medium text-slate-700 mb-1">Pure Term Life Insurance Benefit (₹)</label>
+                    <input id="termInsuranceSumAssured" type="number" name="termInsuranceSumAssured" value={formData.termInsuranceSumAssured} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="Total death assurance" />
                   </div>
                   <div className="sm:col-span-2 md:col-span-1">
-                    <label className="block font-medium text-slate-700 mb-1">Traditional Endowment/ULIP Premium (₹/yr)</label>
-                    <input type="number" name="traditionalPolicyPremiums" value={formData.traditionalPolicyPremiums} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="0" />
+                    <label htmlFor="traditionalPolicyPremiums" className="block font-medium text-slate-700 mb-1">Traditional Endowment/ULIP Premium (₹/yr)</label>
+                    <input id="traditionalPolicyPremiums" type="number" name="traditionalPolicyPremiums" value={formData.traditionalPolicyPremiums} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="0" />
                   </div>
                 </div>
 
                 <h3 className="font-bold text-purple-800 tracking-wider text-[10px] uppercase border-t border-slate-200 pt-4">B. Volatility & Risk Appetite Behavioral Metrics</h3>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="block font-medium text-slate-700 mb-1">Target Core Capital Investment Horizon</label>
-                    <select name="investmentHorizon" value={formData.investmentHorizon} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 bg-white outline-none text-slate-900">
+                    <label htmlFor="investmentHorizon" className="block font-medium text-slate-700 mb-1">Target Core Capital Investment Horizon</label>
+                    <select id="investmentHorizon" title="Target Core Capital Investment Horizon" name="investmentHorizon" value={formData.investmentHorizon} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 bg-white outline-none text-slate-900">
                       <option>Under 3 Years</option>
                       <option>3 to 5 Years</option>
                       <option>5 to 7 Years</option>
@@ -432,8 +432,8 @@ export default function PortfolioAudit() {
                     </select>
                   </div>
                   <div>
-                    <label className="block font-medium text-slate-700 mb-1">Reaction to sudden 20% equity correction</label>
-                    <select name="drawdownPsychology" value={formData.drawdownPsychology} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 bg-white outline-none text-slate-900">
+                    <label htmlFor="drawdownPsychology" className="block font-medium text-slate-700 mb-1">Reaction to sudden 20% equity correction</label>
+                    <select id="drawdownPsychology" title="Reaction to sudden 20% equity correction" name="drawdownPsychology" value={formData.drawdownPsychology} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 bg-white outline-none text-slate-900">
                       <option value="Panic liquidate">Panic entirely, liquidate holdings to cash to stop loss</option>
                       <option value="Balanced Remainder">Do nothing, anxious but remain fully invested</option>
                       <option value="Aggressive buyer">View as systemic discount clearance, increase active SIP sizes</option>
@@ -451,8 +451,8 @@ export default function PortfolioAudit() {
               
               <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
-                  <label className="block font-medium text-slate-700 mb-1">Primary Wealth Trajectory Goal</label>
-                  <select name="primaryGoal" value={formData.primaryGoal} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 bg-white outline-none text-slate-900">
+                  <label htmlFor="primaryGoal" className="block font-medium text-slate-700 mb-1">Primary Wealth Trajectory Goal</label>
+                  <select id="primaryGoal" title="Primary Wealth Trajectory Goal" name="primaryGoal" value={formData.primaryGoal} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 bg-white outline-none text-slate-900">
                     <option value="Retirement Planning">Retirement / FIRE Planning</option>
                     <option value="Child Education">Child Higher Education Fund</option>
                     <option value="Wealth Creation">Long-Term Wealth Compounding (Alpha Focus)</option>
@@ -460,16 +460,16 @@ export default function PortfolioAudit() {
                   </select>
                 </div>
                 <div>
-                  <label className="block font-medium text-slate-700 mb-1">Target Timeline Core (Years) *</label>
-                  <input type="number" name="goalTimelineYears" value={formData.goalTimelineYears} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="e.g. 15" />
+                  <label htmlFor="goalTimelineYears" className="block font-medium text-slate-700 mb-1">Target Timeline Core (Years) *</label>
+                  <input id="goalTimelineYears" type="number" name="goalTimelineYears" value={formData.goalTimelineYears} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="e.g. 15" />
                 </div>
                 <div>
-                  <label className="block font-medium text-slate-700 mb-1">Estimated Corpus in Today's Values (₹) *</label>
-                  <input type="number" name="estimatedCorpusTodayValue" value={formData.estimatedCorpusTodayValue} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="Current cost anchor" />
+                  <label htmlFor="estimatedCorpusTodayValue" className="block font-medium text-slate-700 mb-1">Estimated Corpus in Today's Values (₹) *</label>
+                  <input id="estimatedCorpusTodayValue" type="number" name="estimatedCorpusTodayValue" value={formData.estimatedCorpusTodayValue} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 outline-none text-slate-900" placeholder="Current cost anchor" />
                 </div>
                 <div>
-                  <label className="block font-medium text-slate-700 mb-1">Current Personal Income Tax Slab</label>
-                  <select name="incomeTaxSlabRate" value={formData.incomeTaxSlabRate} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 bg-white outline-none text-slate-900">
+                  <label htmlFor="incomeTaxSlabRate" className="block font-medium text-slate-700 mb-1">Current Personal Income Tax Slab</label>
+                  <select id="incomeTaxSlabRate" title="Current Personal Income Tax Slab" name="incomeTaxSlabRate" value={formData.incomeTaxSlabRate} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 bg-white outline-none text-slate-900">
                     <option>10% Slab</option>
                     <option>20% Slab</option>
                     <option>30% Slab</option>
@@ -477,15 +477,15 @@ export default function PortfolioAudit() {
                   </select>
                 </div>
                 <div>
-                  <label className="block font-medium text-slate-700 mb-1">Preferred Active Fiscal Regime</label>
-                  <select name="preferredTaxRegime" value={formData.preferredTaxRegime} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 bg-white outline-none text-slate-900">
+                  <label htmlFor="preferredTaxRegime" className="block font-medium text-slate-700 mb-1">Preferred Active Fiscal Regime</label>
+                  <select id="preferredTaxRegime" title="Preferred Active Fiscal Regime" name="preferredTaxRegime" value={formData.preferredTaxRegime} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 bg-white outline-none text-slate-900">
                     <option>New Simplified Tax Regime</option>
                     <option>Old Tax Regime (Claiming 80C/80D/Home Loan)</option>
                   </select>
                 </div>
                 <div>
-                  <label className="block font-medium text-slate-700 mb-1">Succession Estate Legal Will Status</label>
-                  <select name="estateWillStatus" value={formData.estateWillStatus} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 bg-white outline-none text-slate-900">
+                  <label htmlFor="estateWillStatus" className="block font-medium text-slate-700 mb-1">Succession Estate Legal Will Status</label>
+                  <select id="estateWillStatus" title="Succession Estate Legal Will Status" name="estateWillStatus" value={formData.estateWillStatus} onChange={handleChange} className="w-full text-xs border border-slate-300 rounded-md p-2 bg-white outline-none text-slate-900">
                     <option>Yes, Legally Formalized</option>
                     <option>No, Asset Transfer Unlocked</option>
                     <option>Requires Review / Setup Advisory</option>
